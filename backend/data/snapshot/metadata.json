@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-24T03:13:56+00:00",
+  "retrieved_at_utc": "2026-12-25T03:03:27+00:00",
   "series": {
     "DFEDTARU": {
       "name": "Federal Funds Target Range - Upper Limit",
@@ -8,8 +8,8 @@
       "source": "Federal Reserve Bank of St. Louis, FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
       "first_date": "2008-12-16",
-      "last_date": "2026-12-23",
-      "rows": 6582
+      "last_date": "2026-12-24",
+      "rows": 6583
     },
     "DFEDTARL": {
       "name": "Federal Funds Target Range - Lower Limit",
@@ -18,8 +18,8 @@
       "source": "Federal Reserve Bank of St. Louis, FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARL",
       "first_date": "2008-12-16",
-      "last_date": "2026-12-23",
-      "rows": 6582
+      "last_date": "2026-12-24",
+      "rows": 6583
     },
     "DFEDTAR": {
       "name": "Federal Funds Target Rate (discontinued 2008-12-15)",
@@ -108,8 +108,8 @@
       "source": "Federal Reserve Bank of St. Louis, FRED",
       "url": "https://fred.stlouisfed.org/series/T10Y2Y",
       "first_date": "1976-06-01",
-      "last_date": "2026-12-23",
-      "rows": 12637
+      "last_date": "2026-12-24",
+      "rows": 12638
     },
     "T10Y3M": {
       "name": "10-Year minus 3-Month Treasury CMT",
@@ -118,16 +118,16 @@
       "source": "Federal Reserve Bank of St. Louis, FRED",
       "url": "https://fred.stlouisfed.org/series/T10Y3M",
       "first_date": "1982-01-04",
-      "last_date": "2026-12-23",
-      "rows": 11246
+      "last_date": "2026-12-24",
+      "rows": 11247
     }
   },
   "treasury_par_curve": {
     "source": "U.S. Department of the Treasury - Daily Treasury Par Yield Curve Rates",
     "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
     "first_date": "1990-01-02",
-    "last_date": "2026-12-23",
-    "rows": 9251,
+    "last_date": "2026-12-24",
+    "rows": 9252,
     "units": "percent, bond-equivalent (semiannual) par yield"
   }
 }
