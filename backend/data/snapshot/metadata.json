@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-25T03:03:27+00:00",
+  "retrieved_at_utc": "2026-12-26T02:57:38+00:00",
   "series": {
     "DFEDTARU": {
       "name": "Federal Funds Target Range - Upper Limit",
@@ -8,8 +8,8 @@
       "source": "Federal Reserve Bank of St. Louis, FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARU",
       "first_date": "2008-12-16",
-      "last_date": "2026-12-24",
-      "rows": 6583
+      "last_date": "2026-12-25",
+      "rows": 6584
     },
     "DFEDTARL": {
       "name": "Federal Funds Target Range - Lower Limit",
@@ -18,8 +18,8 @@
       "source": "Federal Reserve Bank of St. Louis, FRED",
       "url": "https://fred.stlouisfed.org/series/DFEDTARL",
       "first_date": "2008-12-16",
-      "last_date": "2026-12-24",
-      "rows": 6583
+      "last_date": "2026-12-25",
+      "rows": 6584
     },
     "DFEDTAR": {
       "name": "Federal Funds Target Rate (discontinued 2008-12-15)",
